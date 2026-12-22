@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Unicore – Projektstand</title>
+<style>
+:root{--bg:#171a2b;--panel:#21263d;--line:#3a4163;--text:#eceaf4;--dim:#aeb2cc;--gold:#f2c14e;--green:#7fd1a0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.55 system-ui,"Segoe UI",sans-serif}
+main{max-width:44rem;margin:0 auto;padding:2rem 1rem 3rem}
+h1,h2{font-family:Consolas,"Courier New",monospace;line-height:1.2;margin:0}
+h1{font-size:2.25rem;color:var(--gold)}
+h2{font-size:1.2rem;margin-bottom:.75rem}
+p{margin:.4rem 0}
+.dim{color:var(--dim)}
+section{background:var(--panel);border:2px solid var(--line);padding:1.1rem;margin-top:1.25rem}
+.now{border-color:var(--gold)}
+ul,ol{margin:0;padding-left:1.3rem}
+li{margin:.35rem 0}
+.phases{list-style:none;padding:0}
+.phases li{display:flex;gap:.75rem;justify-content:space-between;padding:.45rem 0;margin:0;border-top:1px solid var(--line)}
+.phases li:first-child{border-top:0}
+.phases .state{color:var(--dim);white-space:nowrap}
+.phases .active{color:var(--gold);font-weight:600}
+.phases .active .state{color:var(--gold)}
+.done li::marker{content:"✓  ";color:var(--green)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Unicore</h1>
+<p>Ein 2D-Pixel-Art-RPG für den Browser. „Unicore“ ist ein Arbeitstitel.</p>
+<p class="dim">Zuletzt aktualisiert: <time datetime="2026-12-22">22. Dezember 2026</time></p>
+</header>
+
+<section class="now">
+<h2>Aktuell: Phase 0, Einrichtung</h2>
+<p>Die Werkzeuge stehen. Es fehlt noch die Verbindung zum Grafikprogramm. Danach beginnt die Konzeptarbeit.</p>
+</section>
+
+<section>
+<h2>Erledigt</h2>
+<ul class="done">
+<li>Alle Programme installiert und getestet</li>
+<li>Privates Projekt-Backup eingerichtet</li>
+<li>Ausgangsdokumente gesichert</li>
+<li>Diese Projektseite erstellt</li>
+</ul>
+</section>
+
+<section>
+<h2>Nächste Schritte</h2>
+<ol>
+<li>Grafikwerkzeug verbinden und Verbindung prüfen</li>
+<li>Phase 0 abschließen und freigeben</li>
+<li>Phase 1 starten: vorhandene Ideen auswerten</li>
+</ol>
+</section>
+
+<section>
+<h2>Offene Aufgaben für Ginny</h2>
+<ul>
+<li>Konto beim Grafikwerkzeug anlegen und verbinden</li>
+<li>Phase 0 freigeben</li>
+</ul>
+</section>
+
+<section>
+<h2>Alle Phasen</h2>
+<ul class="phases">
+<li class="active"><span>0. Einrichtung</span><span class="state">läuft</span></li>
+<li><span>1. Quellenanalyse</span><span class="state">offen</span></li>
+<li><span>2. Kreative Grundlage</span><span class="state">offen</span></li>
+<li><span>3. Charaktere</span><span class="state">offen</span></li>
+<li><span>4. Rassen, Klassen, Charaktererstellung</span><span class="state">offen</span></li>
+<li><span>5. Attribute, Progression, Kampf</span><span class="state">offen</span></li>
+<li><span>6. Ausrüstung</span><span class="state">offen</span></li>
+<li><span>7. Biome</span><span class="state">offen</span></li>
+<li><span>8. Quests</span><span class="state">offen</span></li>
+<li><span>9. Spielzeit und Pacing</span><span class="state">offen</span></li>
+<li><span>10. Gesamtprüfung</span><span class="state">offen</span></li>
+</ul>
+</section>
+</main>
+</body>
+</html>
